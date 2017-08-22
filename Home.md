@@ -1,14 +1,14 @@
 # Welcome to the Gopher Sauce Wiki
 
 ### About Gopher Sauce
-Gopher Sauce/Gopher `Server` is a markup language. It supports :
+Gopher Sauce/Gopher `Server` is a markup language and CLI tool. It supports :
 - API endpoint generation
 - simplifying adding pipelines to Go lang templates
 - Active web pages with templates
 - Automatic package management
 
 ### Syntax
-This CLI converts the xml tags within your Gopher sauce file into Go lang code.  Find more information about the behavior of tags in the `XML schema` section.
+This CLI converts the xml tags within your Gopher sauce file into Go lang code.  Find more information about the behavior of tags in the `XML tags` section.
 
 ### Compiler
 Gopher sauce xml files are converted to  Go lang source prior to compilation.
