@@ -1,5 +1,5 @@
 ## Build REST API endpoints
-This section covers how to create http request hooks within your GoS application. If a request's method and path match a declared endpoint, the declared Go lang statements will be ran.
+If a request's method and path match a declared endpoint, the declared Go lang statements will be ran.
 
 ### Attributes
 
