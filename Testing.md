@@ -15,6 +15,6 @@ Within your test console, run `t <template_name>`. To test with an interface dec
 ## Debug a path
 Within your test console, run `p <path>` to test it. `<path>` is the request path to the resource you wish to test. For example to test http://localhost:8080/path, the command would be `p /path`.
 
-## Example
+## Debug a method
 
 To test a method declared within GoS named `Sample`, the console input would be `m Sample.` If your method requires a string input for example, the command would be `m Sample "string_arg"`.
