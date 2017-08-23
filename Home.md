@@ -8,7 +8,7 @@ Gopher Sauce/Gopher `Server` is a markup language and CLI tool. It supports :
 - Automatic package management
 
 ### Syntax
-This CLI converts the xml tags within your Gopher sauce file into Go lang code.  Find more information about the behavior of tags in the `XML tags` section.
+This CLI converts the xml tags within your Gopher sauce file into Go lang code.  Find more information about the behavior of tags in the `XML tags` section. Get the autocomplete on sublime, Search for Gopher Sauce on package control.
 
 ### Compiler
 Gopher sauce xml files are converted to  Go lang source prior to compilation.
