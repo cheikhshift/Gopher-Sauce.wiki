@@ -9,7 +9,6 @@ Here is a tutorial on sending emails with active pages [Link](https://github.com
 
 ## Template interface
 
-# Gos page
 This section covers the variables accessible to a template page in your GoS project's web root.
 
 More information on [sessions.Session](http://www.gorillatoolkit.org/pkg/sessions)
