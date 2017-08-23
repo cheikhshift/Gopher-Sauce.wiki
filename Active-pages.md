@@ -20,7 +20,7 @@ The Go lang interface for a page in your web root :
 					    Session *sessions.Session // aka map[string]interface{}
 			}
 
-These variables are accessible to template web pages within your project's web root. For templates in your template class folder, GoS will use the explicitly defined (`<struct>`)interface for that template. If no interface is set, `NoStruct{}` will be used.
+These variables are accessible to template web pages within your project's web root. For templates in your template folder, GoS will use the explicitly defined (`<struct>`)interface for that template. If no interface is set, `NoStruct{}` will be used.
 
 ### More information
 Here is more information about Go lang's template engine [Link](https://golang.org/pkg/text/template/#hdr-Actions).
