@@ -6,7 +6,7 @@ Run the command `$GOPATH/bin/gos --bench` to open the server benchmark console.
 - Benchmark a GoS method (func) : `m <method name> args...(Can use golang statements as well)`
 - Benchmark a template : `t <template name> <json_of_interface(optional)>`
 - Benchmark a server path (API | page) : `p </path/to/resource/without/hostname/> <json_of_request(optional)> <method_of_request(optional)>` 
-- Benchmark a func in current main package : `f <func_name> args...(Use golang statements as well)`
+- Benchmark a func in current main package : `f <func_name> args...(Use golang statements as well for [..args] )`
 
 
 ## Benchmark a Template
