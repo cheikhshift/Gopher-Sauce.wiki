@@ -3,7 +3,7 @@ This page covers the creation of dynamic web pages.
 
 ## Create a page
 
-To add a new page, create a new `page_name.tmpl` file within your GoS project web root. If you used make, your web root folder would be `web`.  To access your page visit `hostname/page_name`.
+To add a new page, create a new `page_name.tmpl` file within your GoS project web root. If you used the CLI argument `--make`, your web root folder would be `web`.  To access your page visit `hostname/page_name`.
 
 Here is a tutorial on sending emails with active pages [Link](https://github.com/cheikhshift/gopher-sauce-methods).
 
@@ -20,17 +20,18 @@ The Go lang interface for a page in your web root :
 					    Session *sessions.Session // aka map[string]interface{}
 			}
 
-These variables are accessible to template web pages within your project's web root. For templates in your template folder, GoS will use the explicitly defined (`<struct>`)interface for that template. If no interface is set, `NoStruct{}` will be used.
+These variables are accessible to template web pages within your project's web root. Field `R` would be accessed with syntax `{{ .R }}`. For templates in your template (`tmpl`) folder, GoS will use the explicitly defined (`<struct>`)interface for that template. If no interface is set, `NoStruct{}` will be used, hence no fields available.
 
 ### More information
+
 Here is more information about Go lang's template engine [Link](https://golang.org/pkg/text/template/#hdr-Actions).
 
-Here is a guide to managing data with templates [Link](https://github.com/cheikhshift/gopher-sauce-database). 
+Here is a guide to managing data with templates and updating interface fields [Link](https://github.com/cheikhshift/gopher-sauce-database). 
 
 ### GoS exclusive template methods
 
 This section covers the list of functions available within all your templates compiled using GoS.
-Please keep in mind that the .Session and .R variable are only available to template files within your server web root.
+Please keep in mind that the .Session and .R variable are only available to template files within your server web root ( default is `web`).
 
  - js - will take its only input and add it as the src attribute of the html `<script/>` tag `<script src="var"></script>`
 	 - Usage : `{{js  "dist/js/bootstrap.js"}}`
