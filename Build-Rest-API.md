@@ -7,13 +7,9 @@ If a request's method and path match a declared endpoint, the declared Go lang s
 	InnerXML - Go lang statements ran on endpoint execution
 	type - This specifies the request method ie: POST,GET,PUT,DELETE, star (to create a new http.handler)
 
-The example below will declare a method and api end point within the GoS configuration called login. The tag defined will create a rest call : `POST /index/api`
+The example below will declare api end point within the GoS configuration called login. The tag defined will create a rest call : `POST /index/api`
 
 	<gos>
-		...
-			<methods>	
-			...
-		</methods>
 		...
 		<endpoints>
 			   <end path="/index/api" type="POST" >
@@ -31,6 +27,7 @@ The example below will declare a method and api end point within the GoS configu
 		fmt.Println("Login!! -> " + session.Values["username"].(string))
 	}
 	
+The `func mResponse` will convert an `interface{}` to a JSON string.
 
 Here are the variables that are available to your api Go code block :
 
