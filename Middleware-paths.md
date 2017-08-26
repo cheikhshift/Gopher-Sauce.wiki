@@ -1,5 +1,5 @@
 # Middleware paths
-Execute blocks of go code when a request path contains your supplied string. If you supplied a path of `sample/`, your block would run on request `/any/string/sample/code/goes` or `/another/path/code/sample/`.
+Execute blocks of go code when a request path contains your supplied string. If you supplied a path of `sample/`, your block would run on request with sample paths :  `/any/string/sample/code/goes` or `/another/path/code/sample/`.
 
 ## How-to
 Within your `.gxml` file add an `<end>` tag with type `f`. Your file should look like this : 
