@@ -4,13 +4,14 @@ Execute blocks of go code when a request path contains your supplied string. If 
 ## How-to
 Within your `.gxml` file add an `<end>` tag with type `f`. Your file should look like this : 
 
-   <gos>
-     <endpoints>
-       <end type="f" path="/path/to/match">
-       /* Go code */
-     </end>
-    </endpoints>
-  </gos>
+	   <gos>
+	     <endpoints>
+	       <end type="f" path="/path/to/match">
+	       /* Go code */
+	     </end>
+	    </endpoints>
+	  </gos>
+
 
 ## Request control.
 
