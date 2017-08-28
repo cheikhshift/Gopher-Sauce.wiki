@@ -14,7 +14,7 @@ This CLI converts the xml tags within your Gopher sauce file into Go lang code. 
 Gopher sauce xml files are converted to  Go lang source prior to compilation.
 
 ### Extensions
-Any of your declared tags within a Gopher sauce xml file can be exported to another project. Checkout [the active MVC via websocket package](https://github.com/cheikhshift/tick). To have a Gopher sauce extension listed create a new issue with a link to your repository.
+Any of your declared tags within a Gopher sauce xml file can be exported to another project. Checkout [the active MVC via websocket package](https://github.com/cheikhshift/tick). To have a Gopher sauce extension listed create a new issue with a link to your repository or update the extensions' page wiki.
 
 ### How to install GoS
 	go get github.com/cheikhshift/gos
