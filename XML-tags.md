@@ -143,10 +143,10 @@ Will become (within your Go program)
 ## Header
 
 ### Structs
-The `<struct/>` tag will declare a new Go structure within within your generated Go src.
+The `<struct/>` tag will declare a new Go interface within within your generated Go src.
 #### Attributes
-name - The name of this structure
-** Innerxml Struct field declarations.
+- name - The name of this structure
+- Innerxml - Struct field declarations.
 
 The example below declares a Go struct named DemoGos with a sub structure called DemoChild. The struct DemoGos has attributes SomeAttr and Child. 
 
