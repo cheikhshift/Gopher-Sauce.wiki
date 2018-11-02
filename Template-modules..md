@@ -25,7 +25,7 @@ To load a module, invoke the pipeline corresponding to the package name. Having 
 ## e-Workshop
 Try out the `Package module` workshops to see modules in action :
 
-+ WIP
++ [e Workshop 01: Load a template from module.](https://github.com/cheikhshift/Gopher-Sauce/wiki/e-Workshop-01:-Load-a-template-from-module.)
 
 ### Package Guidelines
 + Your exported package methods must return a variable.
