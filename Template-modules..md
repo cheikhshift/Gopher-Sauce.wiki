@@ -27,7 +27,7 @@ Try out the `Package module` workshops to see modules in action :
 
 + [e Workshop 01: Load a template from module.](https://github.com/cheikhshift/Gopher-Sauce/wiki/e-Workshop-01:-Load-a-template-from-module.)
 
-+ [e Workshop 02 : Invoke a function from module.] (https://github.com/cheikhshift/Gopher-Sauce/wiki/e-Workshop-02-:-Invoke-a-function-from-module.)
++ [e Workshop 02 : Invoke a function from module.](https://github.com/cheikhshift/Gopher-Sauce/wiki/e-Workshop-02-:-Invoke-a-function-from-module.)
 
 + Have a suggestion of what should be covered, send me an email at : cheikhhseck@gmail.com
 
