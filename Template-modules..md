@@ -15,7 +15,7 @@ You must export a Gopher Sauce project with type package. This is to export the 
 There are no special requirements to making a Gopher Sauce package exportable. Write your code as you usually would.
 
 ### Global level
-Each module is loaded through a pipeline. The pipeline will be named after the value set within your package's GXML tag : `<package>${MODULE NAME}</package>`. This pipeline returns a struct literal from your module's package, this struct has your package's templates and declared pipelines as struct methods. 
+Each module is loaded through a template pipeline. The pipeline will be named after the value set within your package's GXML tag : `<package>${MODULE NAME}</package>`. This pipeline returns a struct literal from your module's package, this struct has your package's templates and declared pipelines as struct methods. 
 
 Exporting a function or template works the same way as in Go, prefix the name of your method or template with a capital letter.
 
