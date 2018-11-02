@@ -51,7 +51,7 @@ In this workshop you will learn how to write a function and use it within a temp
 			import "testing"
 			import "fmt"
 			
-			func TestFetch(t *testing.T) {
+			func TestGreet(t *testing.T) {
 			
 				// name of test case
 				name := "test"
