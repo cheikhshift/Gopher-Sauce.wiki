@@ -30,6 +30,6 @@ Try out the `Package module` workshops to see modules in action :
 ### Package Guidelines
 + Your package methods must return a variable.
 + Your package's GXML must have a package name set.
-+ Your templates should be reusable.
++ Your templates' name should be capitalized to export it.
 + Your package should include a readme with basic examples of template module.
 + Your package should include unit tests.
