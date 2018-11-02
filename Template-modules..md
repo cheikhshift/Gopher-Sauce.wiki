@@ -1,5 +1,5 @@
 ## Package modules
-As of Gopher Sauce version `0.6.0`, you may import packages to your templates with modules. The module approach was implemented to give developers the possibility of isolating (encapsulating) code and choosing which packages are loaded (to manage performance, avoid declaration conflicts).
+As of Gopher Sauce version `0.6.0`, you may import packages to your templates as modules. The module approach was implemented to give developers the possibility of isolating (encapsulating) code and choosing which packages are loaded (to manage performance, avoid declaration conflicts).
 
 Package modules are generated from Gopher Sauce projects with deploy type set to `package`.  The package name set will be used to load your module within a template. Insert a new import tag within your project to add a package with template modules. The newly inserted tag must point to a GXML source file, Gopher Sauce will handle the rest.
 
