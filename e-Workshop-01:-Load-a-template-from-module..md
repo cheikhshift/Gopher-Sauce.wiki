@@ -110,7 +110,7 @@ In this workshop you will learn how to build a template and use it as a module, 
 ### Use template module
 
 1. Create a new file within your project's `web` directory. This file will be named `index.tmpl`.
-2. Open file `web/index.tmpl` with your favorite text editor, and add the following line to import this new module to project.
+2. Open file `web/index.tmpl` with your favorite text editor, and add the following line to import this new module.
 
 		{{ $pkg := gospkg }}
 
