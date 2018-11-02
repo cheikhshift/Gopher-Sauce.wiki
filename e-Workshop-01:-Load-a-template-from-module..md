@@ -112,7 +112,7 @@ In this workshop you will learn how to build a template and use it as a module, 
 1. Create a new file within your project's `web` directory. This file will be named `index.tmpl`.
 2. Open file `web/index.tmpl` with your favorite text editor, and add the following line to import this new module to project.
 
-		{{ $pkg := gosenc }}
+		{{ $pkg := gospkg }}
 
 3. Add the following line to `web/index.tmpl` to :
 	1. Allocate a new struct with the specified source 
